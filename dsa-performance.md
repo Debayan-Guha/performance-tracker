@@ -72,69 +72,6 @@ INSERT INTO my_progress (problem_name, problem_link, code_link, platform, topic,
 
 
 
-# When too Use which query
-
-## 🚀 DAILY QUERIES
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Problems needing immediate revision (#2.1) | Know what to practice today | Bad/good problems you haven't revised recently |
-| What to revise today (#8) | Personalized revision plan | Priority problems based on understanding + last revised |
-| Gaps in practice (#7.3) | Check consistency | Days since last solved problem |
-
-## 📊 WEEKLY QUERIES (Every Sunday)
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Current status summary (#1.1) | Overall progress | Total problems vs mastered vs needs work |
-| Weekly activity (#7.1 – last 7 days) | Check consistency | Problems solved each day this week |
-| Performance summary (#9) | Weekly report card | Problems solved, mastery rate, newly mastered |
-| Speed improvement (#6.1) | Measure progress | Average solving time improvement |
-
-##🎯 MONTHLY QUERIES (Deep Analysis)
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Best topics (#3.1) | Identify strengths | Topics with highest mastery |
-| Weakest topics (#3.2) | Find weak areas | Topics with most bad understanding |
-| Detailed subtopic breakdown (#3.3) | Granular analysis | Perfect/good/bad count per subtopic |
-| Most effective approaches (#4.1) | Understand what works | Approaches with lowest time + highest mastery |
-| Approaches needing improvement (#4.2) | Find weak solving patterns | Approaches where you struggle |
-
-## 🏢 BEFORE INTERVIEW QUERIES
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Problems by company (#5.1) | Company-specific prep | Problems grouped by company tag |
-| Company-wise mastery (#5.2) | Measure interview readiness | Ready vs needs revision |
-| Target company revision (#5.3) | Focused preparation | Problems for a specific company (e.g., Google) |
-
-## 💪 MOTIVATION BOOST QUERIES
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Top 5 fastest solves (#6.3) | Build confidence | Problems solved quickly |
-| Best topics (#3.1) | See strengths | High mastery topics |
-| Improvement over time (#1.2) | Track growth | Monthly increase in perfected problems |
-
-## ⚠️ MONITORING QUERIES
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Overdue revision (#2.2) | Avoid forgetting | Problems not revised in 30+ days |
-| Problems taking too long (#6.2) | Find bottlenecks | Problems taking >30 minutes |
-| Best solving days (#7.2) | Optimize study schedule | Most productive days |
-
-## 📈 PLANNING QUERIES
-
-| Query | Why | What It Tells You |
-|--------|-----|-------------------|
-| Weakest topics (#3.2) | Plan next focus area | Topics needing attention |
-| Approaches needing improvement (#4.2) | Improve weak methods | Problem-solving techniques to study |
-| Spaced repetition schedule (#2.3) | Plan revisions | Future revision timing |
-
-
-
 
 
 # Performance Tracking Queries
